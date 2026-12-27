@@ -1,0 +1,30 @@
+// Place your key bindings in this file to override the defaults
+[
+    {
+        "key": "ctrl+.",
+        "command": "workbench.action.toggleMaximizedPanel",
+        // "command": "workbench.action.toggleEditorVisibility"  either one
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+e",
+        "command": "workbench.action.terminal.focus",
+        "when": "!terminalFocus"
+    },
+    // Abre e fecha o terminal: ctrl+j no Linux, cmd+k no macOS
+    {
+        "key": "ctrl+j",
+        "mac": "cmd+j",
+        "command": "workbench.action.terminal.toggleTerminal"
+    }
+    {
+        "key": "ctrl+b",
+        "mac": "cmd+b",
+        "command": "workbench.action.toggleSidebarVisibility"
+    }
+]

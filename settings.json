@@ -1,0 +1,174 @@
+{
+    "workbench.sideBar.location": "left",
+    //"editor.fontFamily": "ComicShannsMono Nerd Font Mono",
+    "editor.fontFamily": "BlexMono Nerd Font Mono",
+    "editor.fontLigatures": true,
+    "editor.fontSize": 15,
+    "terminal.integrated.fontFamily": "IosevkaTerm NF",
+    // "editor.lineNumbers": "relative",
+    "terminal.integrated.fontSize": 16,
+    // Deixa o ctrl+. chegar no VS Code com o terminal focado
+    "terminal.integrated.commandsToSkipShell": ["workbench.action.toggleMaximizedPanel"],
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/《 oil.code 》": true,
+        "oil:/**": true,
+        "oil-preview:/**": true
+    },
+    "search.exclude": {
+        "**/node_modules": true,
+        "**/bower_components": true,
+        "**/*.code-search": true,
+        "**/《 oil.code 》": true,
+        "oil:/**": true,
+        "oil-preview:/**": true
+    },
+    "vim.leader": "<Space>",
+    "vim.handleKeys": {
+        "<C-a>": false, "<C-f>": false, "<C-j>": false
+    },
+    "extensions.experimental.affinity": {
+        "vscodevim.vim": 1,
+        "asvetliakov.vscode-neovim": 1
+    },
+    "vim.easymotion": true,
+    "vim.incsearch": true,
+    "vim.useSystemClipboard": true,
+    "vim.useCtrlKeys": true,
+    "vim.hlsearch": false,
+    "vim.insertModeKeyBindings": [
+        { "before": ["j", "j"], "after": ["<Esc>"] }
+    ],
+    "vim.normalModeKeyBindingsNonRecursive": [
+        { "before": ["<leader>", "g"], "commands": ["editor.action.revealDefinition"] },
+        { "before": ["<leader>", "k"], "commands": ["editor.action.showHover"] },
+        { "before": ["<leader>", "v"], "commands": ["workbench.action.splitEditor"] },
+        { "before": ["<leader>", "s"], "commands": ["workbench.action.splitEditorDown"] },
+        { "before": ["]", "c"], "commands": ["workbench.action.editor.nextChange"] },
+        { "before": ["[", "c"], "commands": ["workbench.action.editor.previousChange"] },
+        { "before": ["<leader>", "x"], "commands": ["workbench.action.toggleMaximizedPanel"] },
+        { "before": ["<S-Tab>"], "commands": ["workbench.action.previousEditor"] },
+        { "before": ["<leader>", "q"], "commands": ["workbench.action.terminal.killEditor"] },
+        { "before": ["<Tab>"], "commands": ["workbench.action.nextEditor"] },
+        { "before": ["<C-t>"], "commands": ["workbench.view.search"] },
+        { "before": ["<leader>", "f"], "commands": ["workbench.action.quickOpen"] },
+        { "before": ["<leader>", "d"], "after": ["d", "d"] },
+        { "before": ["<C-n>"], "commands": [":nohl"] },
+        { "before": ["K"], "commands": ["lineBreakInsert"], "silent": true }
+    ],
+    "vim.normalModeKeyBindings": [
+        {
+            "before": ["z", "a"],
+            "commands": [{ "command": "editor.toggleFold" }],
+            "silent": true
+        },
+        {
+            "before": ["-"],
+            "commands": [{ "command": "oil-code.open" }],
+            "recursive": true
+        },
+        {
+            "before": ["\n"],
+            "commands": [{ "command": "oil-code.select" }],
+            "when": "editorTextFocus && editorLangId == oil",
+            "recursive": true
+        },
+        {
+            "before": ["<cr>"],
+            "commands": [{ "command": "oil-code.select" }],
+            "when": "editorTextFocus && editorLangId == oil"
+        },
+        {
+            "before": ["<c-l>"],
+            "commands": [{ "command": "oil-code.refresh" }]
+        },
+        {
+            "before": ["`"],
+            "commands": [{ "command": "oil-code.cd" }]
+        },
+        {
+            "before": ["g", "d"],
+            "commands": [{ "command": "oil-code.toggleDetails" }],
+            "when": "editorTextFocus && editorLangId == oil"
+        }
+    ],
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.colorTheme": "One Dark Pro Darker",
+    "git.openRepositoryInParentFolders": "always",
+    "claudeCode.preferredLocation": "panel",
+    "material-icon-theme.folders.theme": "classic",
+    "claudeCode.hideOnboarding": true,
+    "groupImports.onSave": false,
+
+    // Nix
+    "nix.enableLanguageServer": true,
+    "nix.serverPath": "nixd",
+    "nix.serverSettings": { "nixd": { "formatting": { "command": ["nixfmt"] } } },
+    "[nix]": { "editor.formatOnSave": true }
+}
+
+    // THEMA DA SHOPEE by caio bal
+    // "workbench.colorCustomizations": {
+    //     "list.inactiveSelectionBackground": "#EE4D2D",
+    //     "sideBar.background": "#EE4D2D",
+    //     "sideBar.foreground": "#FFFFFF",
+    //     "editor.background": "#EE4D2D",
+    //     "editor.foreground": "#113366",
+    //     "sideBarSectionHeader.background": "#EE4D2D",
+    //     "sideBarSectionHeader.foreground": "#113366",
+    //     "activityBar.border": "#FFFFFF",
+    //     "statusBar.background": "#FFFFFF",
+    //     "scrollbarSlider.activeBackground": "#EE4D2D",
+    //     "scrollbarSlider.hoverBackground": "#EE4D2D",
+    //     "badge.background": "#81CA91",
+    //     "terminal.border": "#999999",
+    //     "terminal.dropBackground": "#999999",
+    //     "terminal.background": "#EE4D2D",
+    //     "terminal.foreground": "#EE4D2D",
+    //     "terminal.ansiBlack": "#EE4D2D",
+    //     "terminal.ansiBlue": "#EE4D2D",
+    //     "titleBar.activeBackground": "#EE4D2D",
+    //     "titleBar.activeForeground": "#EE4D2D",
+    //     "titleBar.inactiveBackground": "#EE4D2D",
+    //     "titleBar.inactiveForeground": "#EE4D2D",
+    //     "titleBar.border": "#EE4D2D",
+    //     "textBlockQuote.background": "#113366",
+    //     "textBlockQuote.border": "#113366",
+    //     "textCodeBlock.background": "#113366",
+    //     "textLink.activeForeground": "#113366",
+    //     "textLink.foreground": "#113366",
+    //     "textPreformat.foreground": "#113366",
+    //     "textSeparator.foreground": "#113366",
+    //     "panel.background": "#EE4D2D",
+    //     "panel.border": "#113366",
+    //     "panel.dropBackground": "#113366",
+    //     "panelTitle.activeBorder": "#113366",
+    //     "panelTitle.activeForeground": "#113366",
+    //     "panelTitle.inactiveForeground": "#FFFFFF",
+    //     "tab.activeBackground": "#EE4D2D",
+    //     "tab.activeForeground": "#FFFFFF",
+    //     "tab.border": "#113366",
+    //     "tab.activeBorder": "#113366",
+    //     "tab.unfocusedActiveBorder": "#113366",
+    //     "tab.inactiveBackground": "#EE4D2D",
+    //     "tab.inactiveForeground": "#FFFFFF",
+    //     "tab.unfocusedActiveForeground": "#FFFFFF",
+    //     "tab.unfocusedInactiveForeground": "#FFFFFF",
+    //     "tab.hoverBackground": "#113366",
+    //     "tab.unfocusedHoverBackground": "#113366",
+    //     "tab.hoverBorder": "#FFFFFF",
+    //     "tab.unfocusedHoverBorder": "#FFFFFF",
+    //     "editorGroup.background": "#EE4D2D",
+    //     "editorGroup.border": "#EE4D2D",
+    //     "editorGroup.dropBackground": "#EE4D2D",
+    //     "editorGroupHeader.noTabsBackground": "#EE4D2D",
+    //     "editorGroupHeader.tabsBackground": "#EE4D2D",
+    //     "editorGroupHeader.tabsBorder": "#113366",
+    //     "sideBar.border": "#113366",
+    //     "sideBar.dropBackground": "#113366",
+    //     "sideBarTitle.foreground": "#113366",
+    // },
