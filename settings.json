@@ -1,6 +1,8 @@
 {
-    "workbench.sideBar.location": "left",
     //"editor.fontFamily": "ComicShannsMono Nerd Font Mono",
+    "workbench.sideBar.location": "left",
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.colorTheme": "Atom One Dark",
     "editor.fontFamily": "BlexMono Nerd Font Mono",
     "editor.fontLigatures": true,
     "editor.fontSize": 15,
@@ -96,8 +98,6 @@
             "when": "editorTextFocus && editorLangId == oil"
         }
     ],
-    "workbench.iconTheme": "material-icon-theme",
-    "workbench.colorTheme": "One Dark Pro Darker",
     "git.openRepositoryInParentFolders": "always",
     "claudeCode.preferredLocation": "panel",
     "material-icon-theme.folders.theme": "classic",

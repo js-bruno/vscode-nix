@@ -1,16 +1,13 @@
 {
   description = "VSCODEE";
-
   inputs = { nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-
     nix-vscode-extensions = {
       url = "github:nix-community/nix-vscode-extensions";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
-  outputs =
-    { nixpkgs, nix-vscode-extensions, ... }:
+  outputs = { nixpkgs, nix-vscode-extensions, ... }:
     let
       forAllSystems = nixpkgs.lib.genAttrs [
         "x86_64-linux"
@@ -39,6 +36,7 @@
               catppuccin.catppuccin-vsc
               pkief.material-icon-theme
               jdinhlife.gruvbox
+              akamud.vscode-theme-onedark
 
               jnoortheen.nix-ide
               golang.go
